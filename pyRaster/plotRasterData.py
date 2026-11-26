@@ -239,6 +239,7 @@ if( not infoOnly ):
     filename = filename.strip('.npz')+'.'+save
     fig.savefig( filename, format=save, dpi=args.dpi)
   
+  plt.tight_layout()
   plt.show()
 else:
   R = None
