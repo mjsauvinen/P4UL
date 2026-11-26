@@ -223,7 +223,7 @@ plotDict = {
 if( not infoOnly ):
   
   figDims = size*(Rdims[::-1].astype(float)/np.max(Rdims))
-  fig = plt.figure(num=1, figsize=figDims)
+  fig = plt.figure(num=1, figsize=figDims, layout="constrained")
   if( drawNests): fig = addNests(fig, nlcolor)
   
   fig = addImagePlotDict(fig, plotDict)
@@ -239,7 +239,7 @@ if( not infoOnly ):
     filename = filename.strip('.npz')+'.'+save
     fig.savefig( filename, format=save, dpi=args.dpi)
   
-  plt.tight_layout()
+  
   plt.show()
 else:
   R = None
